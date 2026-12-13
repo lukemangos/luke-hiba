@@ -264,65 +264,21 @@
       padding-bottom: 4px;
     }
 
-    .rsvp-wrap {
-      max-width: 620px;
-      margin: 0 auto;
-      background: var(--surface);
-      padding: 40px;
-      border: 1px solid var(--border);
-    }
-
-    .rsvp-deadline {
-      color: var(--gold-light);
-      text-align: center;
+    .info-subheading {
       font-family: 'Playfair Display', serif;
-      font-size: 20px;
-      margin-bottom: 28px;
+      font-size: 24px;
+      font-weight: 400;
+      color: var(--gold-light);
+      margin-bottom: 8px;
     }
 
-    form label {
-      display: block;
+    .info-item {
+      margin-bottom: 30px;
+    }
+
+    .info-item p {
       color: var(--muted);
-      font-size: 11px;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      margin: 18px 0 7px;
-    }
-
-    form input,
-    form select,
-    form textarea {
-      width: 100%;
-      padding: 13px;
-      background: #111110;
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-family: 'Inter', sans-serif;
       font-size: 13px;
-      border-radius: 0;
-    }
-
-    form textarea {
-      min-height: 110px;
-      resize: vertical;
-    }
-
-    form button {
-      width: 100%;
-      margin-top: 25px;
-      padding: 15px;
-      background: var(--gold);
-      color: #171512;
-      border: none;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-size: 11px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    form button:hover {
-      background: var(--gold-light);
     }
 
     .questions {
@@ -377,10 +333,6 @@
         padding: 25px;
       }
 
-      .rsvp-wrap {
-        padding: 25px;
-      }
-
       .map-frame {
         height: 240px;
       }
@@ -403,7 +355,7 @@
     <a href="#celebration">The Celebration</a>
     <a href="#order">Order of the Day</a>
     <a href="#locations">Locations</a>
-    <a href="#rsvp">RSVP</a>
+    <a href="#other-information">Other Information</a>
     <a href="#questions">Questions</a>
   </nav>
 
@@ -435,8 +387,10 @@
       </div>
 
       <div style="text-align:center; margin-top:35px; color:var(--muted); font-size:13px;">
-        <p><span style="color:var(--gold-light);">Accommodation:</span>
-        The handiest areas to stay will be Ponsonby, Grey Lynn and Freemans Bay.</p>
+        <p>
+          <span style="color:var(--gold-light);">Accommodation:</span>
+          The handiest areas to stay will be Ponsonby, Grey Lynn, Freemans Bay and Avondale.
+        </p>
       </div>
     </section>
 
@@ -461,7 +415,6 @@
           <div class="timeline-time">12:30pm</div>
           <div class="timeline-content">
             <h3>The Ceremony</h3>
-            <p>The ceremony commences at 12.30pm.</p>
           </div>
         </div>
 
@@ -492,7 +445,6 @@
           <div class="timeline-time">3:30pm</div>
           <div class="timeline-content">
             <h3>Speeches</h3>
-            <p>Speeches at the apartment.</p>
           </div>
         </div>
 
@@ -508,15 +460,14 @@
           <div class="timeline-time">7:30pm</div>
           <div class="timeline-content">
             <h3>Dinner at Blue</h3>
-            <p>Time to sit down for dinner.</p>
           </div>
         </div>
 
         <div class="timeline-item">
           <div class="timeline-time">11:30pm</div>
           <div class="timeline-content">
-            <h3>Back to Ours</h3>
-            <p>Blue closes at 11.30pm. Then, back to ours.</p>
+            <h3>Blue closes</h3>
+            <p>Back to ours for those who please.</p>
           </div>
         </div>
 
@@ -542,6 +493,9 @@
       <div class="location-card">
         <h3>Old Government House</h3>
         <p class="address">Entry point: Corner of Symonds Street and Waterloo Quadrant, Auckland.</p>
+        <p>
+          Make your own way to the venue, we recommend catching an Uber.
+        </p>
         <p>
           The best drop-off point is along Waterloo Quadrant.
           From there, follow the signage and pathway into Old Government House.
@@ -584,61 +538,28 @@
       </div>
 
       <div class="location-card">
-        <h3>Back to Ours</h3>
-        <p class="address">Address to be shared separately.</p>
+        <h3>Our House</h3>
         <p>
-          The evening continues back at ours after Blue.
-        </p>
-      </div>
-
-      <div class="location-card">
-        <h3>Our House · Sunday Brunch</h3>
-        <p class="address">Address to be shared separately.</p>
-        <p>
-          Turkish breakfast from 12pm for those who aren't sick of us yet.
+          For the afterparty and Sunday brunch we will share the address close to the time.
         </p>
       </div>
 
     </section>
 
-    <section id="rsvp">
-      <h2 class="section-heading">RSVP</h2>
+    <section id="other-information">
+      <h2 class="section-heading">Other Information</h2>
       <div class="gold-rule"></div>
-      <p class="section-intro">
-        Please let us know whether you can make it.
-      </p>
 
-      <div class="rsvp-wrap">
-        <div class="rsvp-deadline">Kindly RSVP by 1 September 2026</div>
+      <div class="section-intro">
+        <div class="info-item">
+          <h3 class="info-subheading">Dietary Requirements</h3>
+          <p>Let us know your requirements by the end of January.</p>
+        </div>
 
-        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" required>
-
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required>
-
-          <label for="attendance">Will you be joining us?</label>
-          <select id="attendance" name="attendance" required>
-            <option value="">Please select</option>
-            <option value="Attending">Joyfully accepts</option>
-            <option value="Not attending">Regretfully declines</option>
-          </select>
-
-          <label for="guests">Number of guests</label>
-          <select id="guests" name="guests">
-            <option value="1">1</option>
-            <option value="2">2</option>
-            <option value="3">3</option>
-            <option value="4">4</option>
-          </select>
-
-          <label for="message">Dietary requirements or a message for us</label>
-          <textarea id="message" name="message"></textarea>
-
-          <button type="submit">Send RSVP</button>
-        </form>
+        <div class="info-item">
+          <h3 class="info-subheading">Gifts</h3>
+          <p>We don't expect anything, but if you do just leave it at the apartment.</p>
+        </div>
       </div>
     </section>
 
