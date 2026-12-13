@@ -1,8 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Luke & Hiba | 20 March 2027</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,221 +12,409 @@
 
 <style>
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html{
-    scroll-behavior:smooth;
+html {
+    scroll-behavior: smooth;
 }
 
-body{
-    font-family:'Inter', sans-serif;
-    background:#0f0f0f;
-    color:#e8dfcf;
-    line-height:1.7;
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0f0f0f;
+    color: #e8dfcf;
+    line-height: 1.7;
 }
 
 /* NAVIGATION */
 
-nav{
-    position:fixed;
-    top:0;
-    width:100%;
-    background:rgba(10,10,10,0.95);
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(10,10,10,0.96);
     backdrop-filter: blur(10px);
-    border-bottom:1px solid rgba(232,223,207,.1);
-    padding:22px 0;
-    z-index:1000;
+    border-bottom: 1px solid rgba(212,178,122,.15);
+    padding: 20px 0;
+    z-index: 1000;
 }
 
-nav ul{
-    display:flex;
-    justify-content:center;
-    gap:35px;
-    list-style:none;
-    flex-wrap:wrap;
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    list-style: none;
+    flex-wrap: wrap;
+    padding: 0 12px;
 }
 
-nav a{
-    color:#e8dfcf;
-    text-decoration:none;
-    letter-spacing:3px;
-    font-size:0.85rem;
-    text-transform:uppercase;
+nav a {
+    color: #e8dfcf;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+    text-transform: uppercase;
 }
 
-nav a:hover{
-    color:#d4b27a;
+nav a:hover {
+    color: #d4b27a;
 }
 
 /* HERO */
 
-.hero{
-    min-height:100vh;
+.hero {
+    min-height: 100vh;
     background:
-    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
-    url('background.jpg');
+        linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+        url('background.jpg');
 
-    background-size:cover;
-    background-position:center;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
-    color:#f4efe6;
-    padding:20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #f4efe6;
+    padding: 20px;
 }
 
-.hero-content{
-    max-width:800px;
+.hero-content {
+    max-width: 800px;
 }
 
-.hero-content p:first-child{
-    letter-spacing:4px;
-    text-transform:uppercase;
-    margin-bottom:25px;
-    font-size:0.95rem;
+.hero-content p:first-child {
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
 }
 
-.hero h1{
-    font-family:'Playfair Display', serif;
-    font-size:5.8rem;
-    font-weight:600;
-    margin-bottom:20px;
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 5.8rem;
+    font-weight: 600;
+    margin-bottom: 20px;
 }
 
-.hero p{
-    font-size:1.15rem;
+.hero p {
+    font-size: 1.15rem;
 }
 
 /* COUNTDOWN */
 
-.countdown{
-    margin-top:50px;
-    font-family:'Playfair Display', serif;
-    font-size:2.3rem;
-    color:#d4b27a;
+.countdown {
+    margin-top: 45px;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.3rem;
+    color: #d4b27a;
 }
 
 /* GENERAL SECTIONS */
 
-.section{
-    max-width:1100px;
-    margin:auto;
-    padding:110px 25px;
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 100px 25px;
 }
 
-.section h2{
-    text-align:center;
-    font-family:'Playfair Display', serif;
-    font-size:3rem;
-    margin-bottom:60px;
-    color:#d4b27a;
+.section h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin-bottom: 50px;
+    color: #d4b27a;
 }
 
-.grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:30px;
+.section-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: -25px auto 50px;
+    color: #b9b0a3;
 }
 
-.card{
-    background:#171717;
-    border:1px solid rgba(212,178,122,.18);
-    border-radius:12px;
-    padding:40px;
-    box-shadow:0 15px 40px rgba(0,0,0,.35);
+/* CARDS */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
 }
 
-.card h3{
-    font-family:'Playfair Display', serif;
-    color:#d4b27a;
-    margin-bottom:15px;
-    font-size:1.5rem;
+.card {
+    background: #171717;
+    border: 1px solid rgba(212,178,122,.2);
+    border-radius: 10px;
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.3);
 }
 
-.card p{
-    color:#e8dfcf;
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #d4b27a;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+.card p {
+    color: #e8dfcf;
+}
+
+/* ORDER OF THE DAY */
+
+.day-card {
+    margin-bottom: 30px;
+    background: #171717;
+    border: 1px solid rgba(212,178,122,.2);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.day-number {
+    color: #d4b27a;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+}
+
+.day-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #e8dfcf;
+    margin-bottom: 8px;
+}
+
+.day-address {
+    color: #b9b0a3;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+.timeline {
+    border-left: 1px solid rgba(212,178,122,.5);
+    margin-left: 7px;
+    padding-left: 25px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -31px;
+    top: 8px;
+    width: 10px;
+    height: 10px;
+    background: #d4b27a;
+    border-radius: 50%;
+}
+
+.timeline-time {
+    color: #d4b27a;
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-size: 0.95rem;
+}
+
+.timeline-description {
+    color: #e8dfcf;
+    margin-top: 3px;
+}
+
+/* LOCATION INFORMATION */
+
+.location-card {
+    background: #171717;
+    border: 1px solid rgba(212,178,122,.2);
+    border-radius: 10px;
+    padding: 35px;
+    margin-bottom: 25px;
+}
+
+.location-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #d4b27a;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+.location-address {
+    color: #e8dfcf;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.location-note {
+    color: #b9b0a3;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    width: 100%;
+    height: 350px;
+    margin-top: 25px;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid rgba(212,178,122,.25);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    filter: grayscale(85%) invert(90%) contrast(85%);
+}
+
+.map-link {
+    display: inline-block;
+    color: #d4b27a;
+    text-decoration: none;
+    border-bottom: 1px solid #d4b27a;
+    padding-bottom: 3px;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.map-link:hover {
+    color: #f4efe6;
 }
 
 /* RSVP */
 
-.rsvp-form{
-    display:grid;
-    gap:18px;
+.rsvp-form {
+    display: grid;
+    gap: 18px;
 }
 
 input,
 select,
-textarea{
-    width:100%;
-    padding:16px;
-    border-radius:8px;
-    border:1px solid rgba(212,178,122,.2);
-    background:#111;
-    color:#e8dfcf;
-    font-family:'Inter', sans-serif;
-    font-size:1rem;
+textarea {
+    width: 100%;
+    padding: 16px;
+    border-radius: 6px;
+    border: 1px solid rgba(212,178,122,.25);
+    background: #111;
+    color: #e8dfcf;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
 }
 
 input::placeholder,
-textarea::placeholder{
-    color:#9a9388;
+textarea::placeholder {
+    color: #9a9388;
 }
 
-button{
-    padding:18px;
-    border:none;
-    border-radius:8px;
-    background:#d4b27a;
-    color:#111;
-    font-weight:600;
-    cursor:pointer;
-    letter-spacing:2px;
-    text-transform:uppercase;
+select option {
+    background: #111;
+    color: #e8dfcf;
 }
 
-button:hover{
-    opacity:.9;
+button {
+    padding: 18px;
+    border: none;
+    border-radius: 6px;
+    background: #d4b27a;
+    color: #111;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+button:hover {
+    opacity: .9;
+}
+
+/* QUESTIONS */
+
+.contact-card {
+    text-align: center;
 }
 
 /* FOOTER */
 
-footer{
-    border-top:1px solid rgba(212,178,122,.15);
-    text-align:center;
-    padding:60px 20px;
-    background:#0a0a0a;
+footer {
+    border-top: 1px solid rgba(212,178,122,.15);
+    text-align: center;
+    padding: 60px 20px;
+    background: #0a0a0a;
 }
 
-footer h2{
-    font-family:'Playfair Display', serif;
-    color:#d4b27a;
-    margin-bottom:10px;
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    color: #d4b27a;
+    margin-bottom: 10px;
 }
 
-footer p{
-    color:#b9b0a3;
+footer p {
+    color: #b9b0a3;
 }
 
 /* MOBILE */
 
-@media(max-width:768px){
+@media(max-width: 768px) {
 
-.hero h1{
-    font-size:3.5rem;
-}
+    nav {
+        padding: 15px 0;
+    }
 
-.section h2{
-    font-size:2.3rem;
-}
+    nav ul {
+        gap: 12px 18px;
+    }
 
-.countdown{
-    font-size:1.8rem;
-}
+    nav a {
+        font-size: 0.68rem;
+        letter-spacing: 1px;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    .section {
+        padding: 75px 18px;
+    }
+
+    .section h2 {
+        font-size: 2.3rem;
+    }
+
+    .countdown {
+        font-size: 1.8rem;
+    }
+
+    .day-card {
+        padding: 25px;
+    }
+
+    .day-card h3 {
+        font-size: 1.7rem;
+    }
+
+    .location-card {
+        padding: 25px;
+    }
+
+    .map-container {
+        height: 280px;
+    }
 
 }
 
@@ -233,16 +423,23 @@ footer p{
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
     <ul>
         <li><a href="#details">Details</a></li>
-        <li><a href="#travel">Travel</a></li>
+        <li><a href="#order">Order of the Day</a></li>
+        <li><a href="#locations">Locations</a></li>
         <li><a href="#rsvp">RSVP</a></li>
         <li><a href="#contact">Questions</a></li>
     </ul>
 </nav>
 
+
+<!-- HERO -->
+
 <section class="hero">
+
     <div class="hero-content">
 
         <p>You are invited to the wedding of</p>
@@ -254,7 +451,11 @@ footer p{
         <div class="countdown" id="countdown"></div>
 
     </div>
+
 </section>
+
+
+<!-- THE CELEBRATION -->
 
 <section class="section" id="details">
 
@@ -286,25 +487,288 @@ footer p{
 
 </section>
 
-<section class="section" id="travel">
 
-    <h2>Travel Information</h2>
+<!-- ORDER OF THE DAY -->
 
-    <div class="grid">
+<section class="section" id="order">
 
-        <div class="card">
-            <h3>Flying In</h3>
-            <p>Guests travelling from overseas should arrive via Auckland International Airport.</p>
+    <h2>Order of the Day</h2>
+
+    <p class="section-intro">
+        A little guide to the day. We can't wait to celebrate with you.
+    </p>
+
+
+    <!-- LOCATION 1 -->
+
+    <div class="day-card">
+
+        <p class="day-number">Location 01</p>
+
+        <h3>Old Government House</h3>
+
+        <p class="day-address">
+            Corner of Symonds Street and Waterloo Quadrant
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <p class="timeline-time">12:00 PM</p>
+                <p class="timeline-description">
+                    Please arrive from 12pm.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <p class="timeline-time">12:30 PM</p>
+                <p class="timeline-description">
+                    The ceremony will commence.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <p class="timeline-time">After the ceremony</p>
+                <p class="timeline-description">
+                    We will share cake and take photos together.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <p class="timeline-time">2:00 PM</p>
+                <p class="timeline-description">
+                    Shuttles will be leaving the venue.
+                </p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Getting Around</h3>
-            <p>Uber and taxis are widely available throughout Auckland.</p>
+    </div>
+
+
+    <!-- LOCATION 2 -->
+
+    <div class="day-card">
+
+        <p class="day-number">Location 02</p>
+
+        <h3>The Apartment</h3>
+
+        <p class="day-address">
+            15 Hopetoun Street, Freemans Bay
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <p class="timeline-time">2:30 PM</p>
+                <p class="timeline-description">
+                    Drinks and bites at The Apartment.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <p class="timeline-time">3:30 PM</p>
+                <p class="timeline-description">
+                    Speeches.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- LOCATION 3 -->
+
+    <div class="day-card">
+
+        <p class="day-number">Location 03</p>
+
+        <h3>Blue</h3>
+
+        <p class="day-address">
+            1A Franklin Road, Ponsonby
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <p class="timeline-time">Evening</p>
+                <p class="timeline-description">
+                    We will walk down to Blue for drinks and canapés.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <p class="timeline-time">7:30 PM</p>
+                <p class="timeline-description">
+                    Dinner.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <p class="timeline-time">11:30 PM</p>
+                <p class="timeline-description">
+                    The venue closes.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- NEXT DAY -->
+
+    <div class="day-card">
+
+        <p class="day-number">The Following Day</p>
+
+        <h3>Our House</h3>
+
+        <p class="day-address">
+            Sunday, 21 March 2027
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <p class="timeline-time">12:00 PM</p>
+                <p class="timeline-description">
+                    Come and share some brunch with us.
+                </p>
+            </div>
+
         </div>
 
     </div>
 
 </section>
+
+
+<!-- LOCATIONS AND GETTING THERE -->
+
+<section class="section" id="locations">
+
+    <h2>Locations & Getting There</h2>
+
+    <p class="section-intro">
+        Here are the addresses and some helpful information
+        to make getting between locations easier.
+    </p>
+
+
+    <!-- OLD GOVERNMENT HOUSE -->
+
+    <div class="location-card">
+
+        <h3>01. Old Government House</h3>
+
+        <p class="location-address">
+            Entry point: Corner of Symonds Street and Waterloo Quadrant, Auckland.
+        </p>
+
+        <p class="location-note">
+            The best drop-off points are along Waterloo Quadrant.
+            Please follow the signage and pathway into Old Government House.
+        </p>
+
+        <p class="location-note">
+            Please arrive from 12pm. The ceremony will commence at 12:30pm.
+        </p>
+
+        <div class="map-container">
+
+            <iframe
+                src="https://www.google.com/maps?q=Corner+of+Symonds+Street+and+Waterloo+Quadrant,+Auckland,+New+Zealand&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+        <a class="map-link"
+           href="https://www.google.com/maps/search/?api=1&query=Corner+of+Symonds+Street+and+Waterloo+Quadrant+Auckland"
+           target="_blank"
+           rel="noopener">
+           Open entry point in Google Maps →
+        </a>
+
+    </div>
+
+
+    <!-- THE APARTMENT -->
+
+    <div class="location-card">
+
+        <h3>02. The Apartment</h3>
+
+        <p class="location-address">
+            15 Hopetoun Street, Freemans Bay, Auckland.
+        </p>
+
+        <p class="location-note">
+            Join us here for drinks, bites and speeches from 2:30pm.
+        </p>
+
+        <a class="map-link"
+           href="https://www.google.com/maps/search/?api=1&query=15+Hopetoun+Street+Freemans+Bay+Auckland"
+           target="_blank"
+           rel="noopener">
+           Open location in Google Maps →
+        </a>
+
+    </div>
+
+
+    <!-- BLUE -->
+
+    <div class="location-card">
+
+        <h3>03. Blue</h3>
+
+        <p class="location-address">
+            1A Franklin Road, Ponsonby, Auckland.
+        </p>
+
+        <p class="location-note">
+            We will walk down to Blue from The Apartment
+            for evening drinks, canapés and dinner.
+        </p>
+
+        <a class="map-link"
+           href="https://www.google.com/maps/search/?api=1&query=1A+Franklin+Road+Ponsonby+Auckland"
+           target="_blank"
+           rel="noopener">
+           Open location in Google Maps →
+        </a>
+
+    </div>
+
+
+    <!-- NEXT DAY -->
+
+    <div class="location-card">
+
+        <h3>04. Our House</h3>
+
+        <p class="location-address">
+            Sunday brunch · 12:00 PM
+        </p>
+
+        <p class="location-note">
+            Come and share some brunch with us the following day.
+            We'll share the address separately.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- RSVP -->
 
 <section class="section" id="rsvp">
 
@@ -317,34 +781,46 @@ footer p{
         </p>
 
         <form class="rsvp-form"
-action="https://formspree.io/f/xwvdreja"
-method="POST">
+              action="https://formspree.io/f/YOUR_FORM_ID"
+              method="POST">
 
-            <input type="text"
-            name="name"
-            placeholder="Full Name"
-            required>
+            <input
+                type="text"
+                name="name"
+                placeholder="Full Name"
+                required>
 
-            <input type="email"
-            name="email"
-            placeholder="Email Address"
-            required>
+            <input
+                type="email"
+                name="email"
+                placeholder="Email Address"
+                required>
 
             <select name="attendance" required>
+
                 <option value="">Please Select</option>
+
                 <option value="Attending">Attending</option>
+
                 <option value="Not Attending">Not Attending</option>
+
             </select>
 
-            <input type="number"
-            name="guests"
-            placeholder="Number of Guests">
+            <input
+                type="number"
+                name="guests"
+                placeholder="Number of Guests"
+                min="0">
 
-            <textarea rows="5"
-            name="message"
-            placeholder="Dietary requirements or message"></textarea>
+            <textarea
+                rows="5"
+                name="message"
+                placeholder="Dietary requirements or message">
+            </textarea>
 
-            <button type="submit">Send RSVP</button>
+            <button type="submit">
+                Send RSVP
+            </button>
 
         </form>
 
@@ -352,25 +828,33 @@ method="POST">
 
 </section>
 
+
+<!-- QUESTIONS -->
+
 <section class="section" id="contact">
 
     <h2>Questions?</h2>
 
-    <div class="card">
+    <div class="card contact-card">
 
-        <p style="text-align:center;">
-            If you have any questions, please reach out to <strong>Hiba or Luke.</strong>
+        <p>
+            If you have any questions, please reach out to
+            <strong>Hiba or Luke.</strong>
         </p>
 
         <br>
 
-        <p style="text-align:center;">
-            We're happy to help with travel, accommodation, or anything else you may need.
+        <p>
+            We're happy to help with travel, accommodation,
+            or anything else you may need.
         </p>
 
     </div>
 
 </section>
+
+
+<!-- FOOTER -->
 
 <footer>
 
@@ -380,24 +864,35 @@ method="POST">
 
 </footer>
 
+
+<!-- COUNTDOWN -->
+
 <script>
 
-const weddingDate = new Date("March 20, 2027 15:00:00");
+const weddingDate = new Date("March 20, 2027 12:30:00");
 
-function updateCountdown(){
+function updateCountdown() {
 
     const now = new Date();
+
     const diff = weddingDate - now;
 
-    const days = Math.floor(diff / (1000*60*60*24));
+    const countdown = document.getElementById("countdown");
 
-    document.getElementById("countdown").innerHTML =
-    days + " days to go";
+    if (diff <= 0) {
+        countdown.innerHTML = "Today is the day!";
+        return;
+    }
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+    countdown.innerHTML = days + " days to go";
 
 }
 
 updateCountdown();
-setInterval(updateCountdown,1000);
+
+setInterval(updateCountdown, 1000);
 
 </script>
 
